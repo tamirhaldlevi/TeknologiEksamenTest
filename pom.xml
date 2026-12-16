@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>kodebutikken</groupId>
-    <artifactId>SolroedGymnastikforening</artifactId>
+    <artifactId>TeknologiEksamenTest</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>TeknologiEksamenTest</name>
     <description>TeknologiEksamenTest</description>

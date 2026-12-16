@@ -3,10 +3,10 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/")
+@RequestMapping()
 public class HomeController {
 
-    @GetMapping
+    @GetMapping("/home")
     public String home() {
         return "Eksamen Test";
     }
